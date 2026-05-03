@@ -1,0 +1,21 @@
+# Ignore everything by default.
+*
+
+# Allow the curated public files.
+!.gitignore
+!README.md
+!index.html
+!package.json
+!package-lock.json
+!tsconfig.json
+!tsconfig.node.json
+!vite.config.ts
+!src/
+!src/main.ts
+!src/styles/
+!src/styles/main.css
+!src/utils/
+!src/utils/add.ts
+!src/utils/multiply.ts
+!src/utils/greeting.ts
+!src/utils/greeting.test.ts
